@@ -36,6 +36,10 @@ public class CamundaWorker {
             if (nested != null) {
                 return String.valueOf(nested);
             }
+            nested = map.get("response");
+            if (nested != null) {
+                return String.valueOf(nested);
+            }
         }
         return "";
     }

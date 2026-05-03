@@ -46,6 +46,13 @@
 			<artifactId>spring-boot-starter-camunda</artifactId>
 			<version>8.5.0</version>
 		</dependency>
+
+		<!-- Apache PDFBox for text extraction from attachments -->
+		<dependency>
+			<groupId>org.apache.pdfbox</groupId>
+			<artifactId>pdfbox</artifactId>
+			<version>3.0.1</version>
+		</dependency>
 	</dependencies>
 
 	<build>
