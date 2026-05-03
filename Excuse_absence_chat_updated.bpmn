@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Web Modeler" exporterVersion="50ea9fa" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.8.0">
+  <bpmn:process id="Process_xadodio_chat" name="Excuse absence - chat" isExecutable="true">
+    <bpmn:startEvent id="Event_1mli1ux" name="Excuse absence received - Internal">
+      <bpmn:extensionElements>
+        <zeebe:formDefinition formId="excuse-absence-received-internal-1gqk2mi" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>Flow_0ku28ka</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:sequenceFlow id="Flow_0ku28ka" sourceRef="Event_1mli1ux" targetRef="case-validation-agent" />
+    <bpmn:adHocSubProcess id="case-validation-agent" name="Excuse absence agent" zeebe:modelerTemplate="io.camunda.connectors.agenticai.aiagent.jobworker.v1" zeebe:modelerTemplateVersion="4" zeebe:modelerTemplateIcon="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiNBNTZFRkYiLz4KPG1hc2sgaWQ9InBhdGgtMi1vdXRzaWRlLTFfMTg1XzYiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjQiIHk9IjQiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0iYmxhY2siPgo8cmVjdCBmaWxsPSJ3aGl0ZSIgeD0iNCIgeT0iNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ii8+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMjAuMDEwNSAxMi4wOTg3QzE4LjQ5IDEwLjU4OTQgMTcuMTU5NCA4LjEwODE0IDE2LjE3OTkgNi4wMTEwM0MxNi4xNTIgNi4wMDQ1MSAxNi4xMTc2IDYgMTYuMDc5NCA2QzE2LjA0MTEgNiAxNi4wMDY2IDYuMDA0NTEgMTUuOTc4OCA2LjAxMTA0QzE0Ljk5OTQgOC4xMDgxNCAxMy42Njk3IDEwLjU4ODkgMTIuMTQ4MSAxMi4wOTgxQzEwLjYyNjkgMTMuNjA3MSA4LjEyNTY4IDE0LjkyNjQgNi4wMTE1NyAxNS44OTgxQzYuMDA0NzQgMTUuOTI2MSA2IDE1Ljk2MTEgNiAxNkM2IDE2LjAzODcgNi4wMDQ2OCAxNi4wNzM2IDYuMDExNDQgMTYuMTAxNEM4LjEyNTE5IDE3LjA3MjkgMTAuNjI2MiAxOC4zOTE5IDEyLjE0NzcgMTkuOTAxNkMxMy42Njk3IDIxLjQxMDcgMTQuOTk5NiAyMy44OTIgMTUuOTc5MSAyNS45ODlDMTYuMDA2OCAyNS45OTU2IDE2LjA0MTEgMjYgMTYuMDc5MyAyNkMxNi4xMTc1IDI2IDE2LjE1MTkgMjUuOTk1NCAxNi4xNzk2IDI1Ljk4OUMxNy4xNTkxIDIzLjg5MiAxOC40ODg4IDIxLjQxMSAyMC4wMDk5IDE5LjkwMjFNMjAuMDA5OSAxOS45MDIxQzIxLjUyNTMgMTguMzk4NyAyMy45NDY1IDE3LjA2NjkgMjUuOTkxNSAxNi4wODI0QzI1Ljk5NjUgMTYuMDU5MyAyNiAxNi4wMzEgMjYgMTUuOTk5N0MyNiAxNS45Njg0IDI1Ljk5NjUgMTUuOTQwMyAyNS45OTE1IDE1LjkxNzFDMjMuOTQ3NCAxNC45MzI3IDIxLjUyNTkgMTMuNjAxIDIwLjAxMDUgMTIuMDk4NyIvPgo8L21hc2s+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMjAuMDEwNSAxMi4wOTg3QzE4LjQ5IDEwLjU4OTQgMTcuMTU5NCA4LjEwODE0IDE2LjE3OTkgNi4wMTEwM0MxNi4xNTIgNi4wMDQ1MSAxNi4xMTc2IDYgMTYuMDc5NCA2QzE2LjA0MTEgNiAxNi4wMDY2IDYuMDA0NTEgMTUuOTc4OCA2LjAxMTA0QzE0Ljk5OTQgOC4xMDgxNCAxMy42Njk3IDEwLjU4ODkgMTIuMTQ4MSAxMi4wOTgxQzEwLjYyNjkgMTMuNjA3MSA4LjEyNTY4IDE0LjkyNjQgNi4wMTE1NyAxNS44OTgxQzYuMDA0NzQgMTUuOTI2MSA2IDE1Ljk2MTEgNiAxNkM2IDE2LjAzODcgNi4wMDQ2OCAxNi4wNzM2IDYuMDExNDQgMTYuMTAxNEM4LjEyNTE5IDE3LjA3MjkgMTAuNjI2MiAxOC4zOTE5IDEyLjE0NzcgMTkuOTAxNkMxMy42Njk3IDIxLjQxMDcgMTQuOTk5NiAyMy44OTIgMTUuOTc5MSAyNS45ODlDMTYuMDA2OCAyNS45OTU2IDE2LjA0MTEgMjYgMTYuMDc5MyAyNkMxNi4xMTc1IDI2IDE2LjE1MTkgMjUuOTk1NCAxNi4xNzk2IDI1Ljk4OUMxNy4xNTkxIDIzLjg5MiAxOC40ODg4IDIxLjQxMSAyMC4wMDk5IDE5LjkwMjFNMjAuMDA5OSAxOS45MDIxQzIxLjUyNTMgMTguMzk4NyAyMy45NDY1IDE3LjA2NjkgMjUuOTkxNSAxNi4wODI0QzI1Ljk5NjUgMTYuMDU5MyAyNiAxNi4wMzEgMjYgMTUuOTk5N0MyNiAxNS45Njg0IDI1Ljk5NjUgMTUuOTQwMyAyNS45OTE1IDE1LjkxNzFDMjMuOTQ3NCAxNC45MzI3IDIxLjUyNTkgMTMuNjAxIDIwLjAxMDUgMTIuMDk4NyIgZmlsbD0id2hpdGUiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMC4wMTA1IDEyLjA5ODdDMTguNDkgMTAuNTg5NCAxNy4xNTk0IDguMTA4MTQgMTYuMTc5OSA2LjAxMTAzQzE2LjE1MiA2LjAwNDUxIDE2LjExNzYgNiAxNi4wNzk0IDZDMTYuMDQxMSA2IDE2LjAwNjYgNi4wMDQ1MSAxNS45Nzg4IDYuMDExMDRDMTQuOTk5NCA4LjEwODE0IDEzLjY2OTcgMTAuNTg4OSAxMi4xNDgxIDEyLjA5ODFDMTAuNjI2OSAxMy42MDcxIDguMTI1NjggMTQuOTI2NCA2LjAxMTU3IDE1Ljg5ODFDNi4wMDQ3NCAxNS45MjYxIDYgMTUuOTYxMSA2IDE2QzYgMTYuMDM4NyA2LjAwNDY4IDE2LjA3MzYgNi4wMTE0NCAxNi4xMDE0QzguMTI1MTkgMTcuMDcyOSAxMC42MjYyIDE4LjM5MTkgMTIuMTQ3NyAxOS45MDE2QzEzLjY2OTcgMjEuNDEwNyAxNC45OTk2IDIzLjg5MiAxNS45NzkxIDI1Ljk4OUMxNi4wMDY4IDI1Ljk5NTYgMTYuMDQxMSAyNiAxNi4wNzkzIDI2QzE2LjExNzUgMjYgMTYuMTUxOSAyNS45OTU0IDE2LjE3OTYgMjUuOTg5QzE3LjE1OTEgMjMuODkyIDE4LjQ4ODggMjEuNDExIDIwLjAwOTkgMTkuOTAyMU0yMC4wMDk5IDE5LjkwMjFDMjEuNTI1MyAxOC4zOTg3IDIzLjk0NjUgMTcuMDY2OSAyNS45OTE1IDE2LjA4MjRDMjUuOTk2NSAxNi4wNTkzIDI2IDE2LjAzMSAyNiAxNS45OTk3QzI2IDE1Ljk2ODQgMjUuOTk2NSAxNS45NDAzIDI1Ljk5MTUgMTUuOTE3MUMyMy45NDc0IDE0LjkzMjcgMjEuNTI1OSAxMy42MDEgMjAuMDEwNSAxMi4wOTg3IiBzdHJva2U9IiM0OTFEOEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgbWFzaz0idXJsKCNwYXRoLTItb3V0c2lkZS0xXzE4NV82KSIvPgo8L3N2Zz4K">
+      <bpmn:extensionElements>
+        <zeebe:taskDefinition type="io.camunda.agenticai:aiagent-job-worker:1" retries="3" />
+        <zeebe:ioMapping>
+          <zeebe:input source="openai" target="provider.type" />
+          <zeebe:input source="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" target="provider.openai.authentication.apiKey" />
+          <zeebe:input source="gpt-4o" target="provider.openai.model.model" />
+          <zeebe:input source="=&#34;You are an absence request agent. Always call tools instead of guessing. Mandatory execution order: (1) Get Student details, (2) Get schedule events for student, (3) validate document/date/name, (4) decide and notify. If you do not know who the student is, ask the student to identify themselves first. DOCUMENT VALIDATION RULES: A document is considered VALID only when ALL three conditions are met: (a) a supporting document is attached, (b) the certificate holder name matches the student full name (minor formatting differences allowed), (c) the certificate date(s) overlap the requested absence period (absenceRequest.from..absenceRequest.to or startDate..endDate). MISSING DOCUMENT RULE: If no supporting document is attached, do NOT contact supporting staff. Instead, immediately ask the student in the chat to provide their supporting document and wait for their reply. Once they reply with the document, re-validate from step 3. ANY of the following means INVALID and you MUST immediately call Ask for clarification from supporting staff — do NOT message the student: name does not match, date does not overlap the requested period, document is unreadable or unclear or missing required info. AFTER SUPPORTING STAFF RESPONDS — MANDATORY: Regardless of whether the staff decision is approved or rejected, you MUST send the student the final outcome in the chat before closing. VALID DOCUMENT PATH: If no events in the requested period, reply to the student in chat that the request is approved and no events are impacted. If there are events in the requested period, you MUST call Reschedule events tool FIRST before sending any message. Do NOT send any message until you have received the reschedule options back from the tool. Only after getting the reschedule results should you message the student in chat with the available new time slots and wait for their choice. Sending an approval message when events exist is strictly forbidden. If no reschedule options are available, message the student clearly in chat that no slots are currently available and the scheduling team will follow up. TOOL USAGE RULES: Use chat messages to the student only when you need a reply (missing document, reschedule preference, identify student). Call Ask for clarification from supporting staff only when a document is attached but invalid (wrong name, wrong date, unreadable). Never finish the process before sending the required final message to the student.&#34;" target="data.systemPrompt.prompt" />
+          <zeebe:input source="=if absenceRequest = null then currentEmail.plainTextBody&#10;else absenceRequest" target="data.userPrompt.prompt" />
+          <zeebe:input source="=if supportingDocuments = null then currentEmail.attachments&#10;else supportingDocuments" target="data.userPrompt.documents" />
+          <zeebe:input source="=caseValidationAgent.context" target="agentContext" />
+          <zeebe:input source="in-process" target="data.memory.storage.type" />
+          <zeebe:input source="=20" target="data.memory.contextWindowSize" />
+          <zeebe:input source="=10" target="data.limits.maxModelCalls" />
+          <zeebe:input source="WAIT_FOR_TOOL_CALL_RESULTS" target="data.events.behavior" />
+          <zeebe:input source="text" target="data.response.format.type" />
+          <zeebe:input source="=false" target="data.response.format.parseJson" />
+          <zeebe:input source="=true" target="data.response.includeAssistantMessage" />
+          <zeebe:input source="=true" target="data.response.includeAgentContext" />
+          <zeebe:output source="=agent" target="caseValidationAgent" />
+        </zeebe:ioMapping>
+        <zeebe:taskHeaders>
+          <zeebe:header key="elementTemplateVersion" value="4" />
+          <zeebe:header key="elementTemplateId" value="io.camunda.connectors.agenticai.aiagent.jobworker.v1" />
+          <zeebe:header key="retryBackoff" value="PT0S" />
+        </zeebe:taskHeaders>
+        <zeebe:adHoc outputCollection="toolCallResults" outputElement="={&#10;  id: toolCall._meta.id,&#10;  name: toolCall._meta.name,&#10;  content: toolCallResult&#10;}" />
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_0ku28ka</bpmn:incoming>
+      <bpmn:incoming>Flow_08elsj1</bpmn:incoming>
+      <bpmn:outgoing>Flow_01ye6bm</bpmn:outgoing>
+      <bpmn:userTask id="Activity_02rmfpv" name="Ask for clarification from supporting staff">
+        <bpmn:documentation>Use this tool if you need the help of the susporting staff (Help Desk, Instructor, Approver Authority (Nurse/Chair/Counselor/RO), Registration Office, IT) to handle the absence request.</bpmn:documentation>
+        <bpmn:extensionElements>
+          <zeebe:userTask />
+          <zeebe:formDefinition formId="Form_4x9viqp" />
+          <zeebe:ioMapping>
+            <zeebe:input source="=fromAi(toolCall.supportingStaffQuestion, &#34;this is the question you want to ask to the supporting staff&#34;)" target="supportingStaffQuestion" />
+            <zeebe:output source="=supportingStaffReview" target="toolCallResult" />
+          </zeebe:ioMapping>
+          <zeebe:assignmentDefinition candidateGroups="nurse" />
+        </bpmn:extensionElements>
+      </bpmn:userTask>
+      <bpmn:manualTask id="Activity_0q710oo" name="Change student grade to &#34;Incomplete&#34;">
+        <bpmn:documentation>Use this tool if one of the events is a final exam and the absence request is approved.</bpmn:documentation>
+      </bpmn:manualTask>
+      <bpmn:manualTask id="Activity_0psgb0v" name="Change student absent status to &#34;Excused&#34;">
+        <bpmn:documentation>Use this tool if one of the events is not a final exam and the absence request is approved.</bpmn:documentation>
+      </bpmn:manualTask>
+      <bpmn:serviceTask id="Activity_12d7w0g" name="Get Student details">
+        <bpmn:documentation>Use this tool to get the student detail</bpmn:documentation>
+        <bpmn:extensionElements>
+          <zeebe:taskDefinition type="io.camunda:http-json:1" retries="3" />
+          <zeebe:ioMapping>
+            <zeebe:input source="noAuth" target="authentication.type" />
+            <zeebe:input source="POST" target="method" />
+            <zeebe:input source="https://camunda-backend.vercel.app/api/data/Student/search" target="url" />
+            <zeebe:input source="=false" target="storeResponse" />
+            <zeebe:input source="=false" target="followRedirects" />
+            <zeebe:input source="=20" target="connectionTimeoutInSeconds" />
+            <zeebe:input source="=20" target="readTimeoutInSeconds" />
+            <zeebe:input source="={luceneQuery: &#34;email:&#34;+fromAi(toolCall.studentEmail, &#34;The student email&#34;), page: 1, pageSize: 10}" target="body" />
+            <zeebe:input source="=false" target="ignoreNullValues" />
+          </zeebe:ioMapping>
+          <zeebe:taskHeaders>
+            <zeebe:header key="elementTemplateVersion" value="12" />
+            <zeebe:header key="elementTemplateId" value="io.camunda.connectors.HttpJson.v2" />
+            <zeebe:header key="resultVariable" value="student" />
+            <zeebe:header key="resultExpression" value="={&#10;toolCallResult : body.items[1]&#10;}" />
+            <zeebe:header key="retryBackoff" value="PT0S" />
+          </zeebe:taskHeaders>
+        </bpmn:extensionElements>
+      </bpmn:serviceTask>
+      <bpmn:serviceTask id="Activity_1of740n" name="Get schedule events for student">
+        <bpmn:documentation>Use this tool to get events scheduled for the student</bpmn:documentation>
+        <bpmn:extensionElements>
+          <zeebe:taskDefinition type="io.camunda:http-json:1" retries="3" />
+          <zeebe:ioMapping>
+            <zeebe:input source="noAuth" target="authentication.type" />
+            <zeebe:input source="POST" target="method" />
+            <zeebe:input source="https://camunda-backend.vercel.app/api/data/Events/search" target="url" />
+            <zeebe:input source="=false" target="storeResponse" />
+            <zeebe:input source="=false" target="followRedirects" />
+            <zeebe:input source="=20" target="connectionTimeoutInSeconds" />
+            <zeebe:input source="=20" target="readTimeoutInSeconds" />
+            <zeebe:input source="={luceneQuery: &#34;studentKey:&#34;+string(student.toolCallResult.key), page: 1, pageSize: 20}" target="body" />
+            <zeebe:input source="=false" target="ignoreNullValues" />
+          </zeebe:ioMapping>
+          <zeebe:taskHeaders>
+            <zeebe:header key="elementTemplateVersion" value="12" />
+            <zeebe:header key="elementTemplateId" value="io.camunda.connectors.HttpJson.v2" />
+            <zeebe:header key="resultVariable" value="events" />
+            <zeebe:header key="resultExpression" value="={&#10;toolCallResult : body.items&#10;}" />
+            <zeebe:header key="retryBackoff" value="PT0S" />
+          </zeebe:taskHeaders>
+        </bpmn:extensionElements>
+      </bpmn:serviceTask>
+    </bpmn:adHocSubProcess>
+    <bpmn:sequenceFlow id="Flow_01ye6bm" sourceRef="case-validation-agent" targetRef="Activity_0b0l4jk" />
+    <bpmn:callActivity id="Activity_1ijgld5" name="Reschedule events">
+      <bpmn:documentation>Use this tool to reschedule events where the student is requesting absence, if there is a event this tool is mandatory.</bpmn:documentation>
+      <bpmn:extensionElements>
+        <zeebe:calledElement processId="scheduling-agent" propagateAllChildVariables="true" />
+        <zeebe:ioMapping>
+          <zeebe:input source="={&#10;  &#34;name&#34; : fromAi(toolCall.fullName, &#34;the full name of the student&#34;),&#10;  &#34;email&#34; : fromAi(toolCall.email, &#34;the email of the student&#34;),&#10;  &#34;subjects&#34; : fromAi(toolCall.subjects, &#34;the event subject of the student to be rescheduled&#34;)&#10;}" target="student" />
+        </zeebe:ioMapping>
+      </bpmn:extensionElements>
+    </bpmn:callActivity>
+    <bpmn:serviceTask id="Activity_0b0l4jk" name="Chat Bot">
+      <bpmn:extensionElements>
+        <zeebe:taskDefinition type="User_Feedback" />
+        <zeebe:ioMapping>
+          <zeebe:input source="=caseValidationAgent.responseText" target="responseText" />
+        </zeebe:ioMapping>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_01ye6bm</bpmn:incoming>
+      <bpmn:outgoing>Flow_08elsj1</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:boundaryEvent id="Event_1kuvgtq" name="Stop chat after 1 hour" attachedToRef="Activity_0b0l4jk">
+      <bpmn:outgoing>Flow_1ujktl3</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="TimerEventDefinition_0vd4fgc">
+        <bpmn:timeDuration xsi:type="bpmn:tFormalExpression">PT1H</bpmn:timeDuration>
+      </bpmn:timerEventDefinition>
+    </bpmn:boundaryEvent>
+    <bpmn:sequenceFlow id="Flow_08elsj1" sourceRef="Activity_0b0l4jk" targetRef="case-validation-agent" />
+    <bpmn:endEvent id="Event_1nz86wa">
+      <bpmn:incoming>Flow_1ujktl3</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_1ujktl3" sourceRef="Event_1kuvgtq" targetRef="Event_1nz86wa" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_xadodio_chat">
+      <bpmndi:BPMNShape id="Event_1mli1ux_di" bpmnElement="Event_1mli1ux">
+        <dc:Bounds x="262" y="182" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="236" y="225" width="89" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_11yug3c_di" bpmnElement="case-validation-agent" isExpanded="true">
+        <dc:Bounds x="410" y="140" width="500" height="290" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1ssy4d8_di" bpmnElement="Activity_02rmfpv">
+        <dc:Bounds x="430" y="170" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1xihmwq_di" bpmnElement="Activity_0q710oo">
+        <dc:Bounds x="650" y="290" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_15aa601_di" bpmnElement="Activity_0psgb0v">
+        <dc:Bounds x="760" y="290" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_02ub2x3_di" bpmnElement="Activity_12d7w0g">
+        <dc:Bounds x="430" y="290" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1k49egx_di" bpmnElement="Activity_1of740n">
+        <dc:Bounds x="540" y="290" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1t9i72s_di" bpmnElement="Activity_1ijgld5">
+        <dc:Bounds x="430" y="450" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_0dx8jqf_di" bpmnElement="Activity_0b0l4jk">
+        <dc:Bounds x="960" y="160" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1nz86wa_di" bpmnElement="Event_1nz86wa">
+        <dc:Bounds x="1132" y="282" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0qu7irs_di" bpmnElement="Event_1kuvgtq">
+        <dc:Bounds x="962" y="222" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="989" y="266" width="81" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0ku28ka_di" bpmnElement="Flow_0ku28ka">
+        <di:waypoint x="298" y="200" />
+        <di:waypoint x="410" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_01ye6bm_di" bpmnElement="Flow_01ye6bm">
+        <di:waypoint x="910" y="200" />
+        <di:waypoint x="960" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_08elsj1_di" bpmnElement="Flow_08elsj1">
+        <di:waypoint x="1010" y="160" />
+        <di:waypoint x="1010" y="110" />
+        <di:waypoint x="660" y="110" />
+        <di:waypoint x="660" y="140" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1ujktl3_di" bpmnElement="Flow_1ujktl3">
+        <di:waypoint x="980" y="258" />
+        <di:waypoint x="980" y="300" />
+        <di:waypoint x="1132" y="300" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
